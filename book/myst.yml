@@ -11,6 +11,8 @@ project:
     - data/week-8
     - data/week-9
     - data/week-10
+    - data/week-11
+    - data/week-12
   toc:
     - file: index.md
     - file: setup.md
@@ -24,6 +26,8 @@ project:
     - file: chapters/week-8.md
     - file: chapters/week-9.md
     - file: chapters/week-10.md
+    - file: chapters/week-11.md
+    - file: chapters/week-12.md
     - file: projects.md
     - file: solutions.md
     - file: appendix.md

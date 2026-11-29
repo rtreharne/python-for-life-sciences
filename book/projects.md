@@ -11,18 +11,26 @@ The video below gives an overview of the portfolio projects and how to approach 
 
 ## What you must submit to Canvas
 
-Before the deadline stated on Canvas — **before Christmas** — submit **one ZIP file** to the Canvas portfolio submission. The ZIP must contain your complete `LIFE733` folder, including:
+Before the deadline stated on Canvas — **before Christmas** — submit **one ZIP file** to the Canvas portfolio submission. The ZIP must contain your `LIFE733` folder, including:
 
-- your Python solutions for the weekly problems in every `week-*` folder;
+- your Python solutions for the weekly problems from Week 1 to Week 10, in their `week-*` folders (Weeks 11 and 12 are practice only and are not part of the portfolio);
 - all three portfolio projects, including your code, generated inputs, README files, results, and `gai_log.txt` files; and
 - any required test transcript or other evidence produced by a project.
 
-Name the final file clearly, for example `LIFE733_123456789_portfolio.zip`. Do not submit separate weekly files or separate project ZIP files to Canvas. Create one ZIP of the complete `LIFE733` folder and submit it before the Canvas deadline.
+Name the final file clearly, for example `LIFE733_123456789_portfolio.zip`. Do not submit separate weekly files or separate project ZIP files to Canvas. Create one ZIP of your `LIFE733` folder and submit it before the Canvas deadline.
 :::
 
 For Project 1, use the small practice examples written in this chapter to develop and test your code. For Project 2, download and use the shared practice files linked in its section. For Project 3, use the supplied human and mammal proteomes and test the pipeline with the three required proteins. Once your code works with the practice material or required test cases, complete the individual run required by that project. Completing only practice examples does not complete a portfolio project.
 
 Your individual files are personal to your student ID. Entering the same ID again creates the same dataset; different IDs create different DNA data with the same task structure. The generator runs in your browser without sending your ID to a server. Keep the downloaded README with your inputs because it records the dataset version you used.
+
+## Weekly problem solutions
+
+Your weekly problem solutions are marked on **completion only**.
+
+- Submit your own attempt at each problem, even if it is incomplete or does not work yet.
+- Use the [model answers](solutions.md) to check your work after you have tried a problem. Copied model answers do not count as completion.
+- Add brief comments, in your own words, explaining what your code does. You do not need any separate documentation.
 
 ## Required folder and submission structure
 
@@ -39,8 +47,6 @@ LIFE733/
 ├── week-8/
 ├── week-9/
 ├── week-10/
-├── week-11/
-├── week-12/
 └── portfolio/
     ├── project-1/
     │   ├── README.txt
@@ -81,7 +87,7 @@ LIFE733/
         ├── A3_starter.py
         └── select_protein.py
 
-LIFE733_<student-id>_portfolio.zip     ← ZIP this complete LIFE733 folder for Canvas
+LIFE733_<student-id>_portfolio.zip     ← ZIP this LIFE733 folder for Canvas
 ```
 
 Open one part folder in VS Code at a time and check the terminal location before running its script. Use the practice snippets shown in this chapter for initial checks, then run the finished script against the generated `project1_<student-id>_...` filename beside it. Each script must print its result and save it in that same part folder with the exact filename shown above. Do not use a generic `results.txt`, move the file to another folder, or rename it: `test_project1.py` checks these exact paths. The angle-bracketed `<student-id>` is a placeholder: use the nine digits in the downloaded filename, without the angle brackets.
@@ -519,6 +525,6 @@ problems, investigation, fixes, and tests.
 
 ## Check your portfolio work
 
-Before creating your final Canvas ZIP, check that you have completed **all three portfolio projects** and run each project that uses generated data on the dataset created with your own student ID. Keep your code, your checks against the shared practice data, unchanged individual inputs and README files, individual-run output, and the supplied `gai_log.txt` together. Include your completed weekly problem solutions in their `week-*` folders. Do not use generative AI to generate your project code directly; it may support your learning, but the code you submit must be your own.
+Before creating your final Canvas ZIP, check that you have completed **all three portfolio projects** and run each project that uses generated data on the dataset created with your own student ID. Keep your code, your checks against the shared practice data, unchanged individual inputs and README files, individual-run output, and the supplied `gai_log.txt` together. Include your own weekly problem solutions for Weeks 1 to 10 in their `week-*` folders. Do not use generative AI to generate your project code directly; it may support your learning, but the code you submit must be your own.
 
 Be ready to explain how your program reads, validates, transforms, and reports the data. The BioBoost knowledge checks are an additional required part of the LIFE733 portfolio. Instructions for them will follow separately.

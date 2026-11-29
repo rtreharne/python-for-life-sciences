@@ -25,8 +25,8 @@ LIFE733/
 ├── week-8/
 ├── week-9/
 ├── week-10/
-├── week-11/
-├── week-12/
+├── week-11/          ← practice only, not part of the portfolio
+├── week-12/          ← practice only, not part of the portfolio
 └── portfolio/
     ├── project-1/
     ├── project-2/
@@ -35,7 +35,7 @@ LIFE733/
 
 Put your weekly problem solutions and their input data in the matching `week-*` folder. Keep each portfolio project's code, generated inputs, outputs, README, and `gai_log.txt` in its own `project-*` folder. The exact required portfolio layout is shown in the [Portfolio Projects](projects.md) chapter.
 
-At the end of each practical, save your work, check that it is in the right folder, and make a backup (for example, to university storage or another approved location). Before the deadline stated on Canvas, create one ZIP of the complete `LIFE733` folder and submit that single ZIP to Canvas. It must include your weekly problem solutions and all three portfolio projects. **Following this structure throughout the module is essential:** it makes the submission complete, organised, and straightforward to mark.
+At the end of each practical, save your work, check that it is in the right folder, and make a backup (for example, to university storage or another approved location). Before the deadline stated on Canvas, create one ZIP of your `LIFE733` folder and submit that single ZIP to Canvas. It must include your weekly problem solutions for Weeks 1 to 10 and all three portfolio projects. Weeks 11 and 12 are practice only, so you do not need to include them. **Following this structure throughout the module is essential:** it makes the submission complete, organised, and straightforward to mark.
 
 ## University-managed (MWS) PCs
 
