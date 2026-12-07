@@ -63,7 +63,7 @@ Canvas also has
 a 383-row subset with the same columns, which is handy for quick experiments.
 This page uses the full file throughout, so your numbers will only match the
 page if you use `Phosphopeptides.csv`. The
-[Week 11 slide deck on Canvas](https://canvas.liverpool.ac.uk/courses/95131/files/14782078?module_item_id=2784626)
+[Week 11 slide deck on Canvas](https://canvas.liverpool.ac.uk/courses/95131/files/14805149?module_item_id=2784626)
 is an optional companion.
 
 :::{important} These questions are for your own learning
@@ -88,10 +88,7 @@ examples were tested with pandas 2.3 and 3.0, matplotlib 3.10, and numpy 2.4.
 
 ## Load and inspect a table
 
-% VIDEO-TODO A: Load and inspect a table
-:::{note} Video coming soon
-A short video for this section will be added here.
-:::
+<iframe title="Week 11: Load and inspect a table" width="560" height="315" src="https://www.youtube.com/embed/oz5PrfRlNMY" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 By convention, pandas is imported as `pd`. `pd.read_csv` reads a file into a
 **DataFrame**: a table with named columns and labelled rows. Always look at
@@ -270,10 +267,7 @@ Write `q1.py` to load `Phosphopeptides.csv` and print:
 
 ## Select columns and rows
 
-% VIDEO-TODO B: Select columns and rows
-:::{note} Video coming soon
-A short video for this section will be added here.
-:::
+<iframe title="Week 11: Select columns and rows" width="560" height="315" src="https://www.youtube.com/embed/9kHqc3gfccA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Select columns
 
@@ -451,10 +445,7 @@ to print the heaviest peptide's sequence only.
 
 ## Add columns and handle missing values
 
-% VIDEO-TODO C: New columns, missing values, and log transforms
-:::{note} Video coming soon
-A short video for this section will be added here.
-:::
+<iframe title="Week 11: New columns, missing values, and log transforms" width="560" height="315" src="https://www.youtube.com/embed/AhD59prS8cA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Calculate new columns
 
@@ -501,9 +492,6 @@ import pandas as pd
 df = pd.read_csv("Phosphopeptides.csv")
 intensities = df.filter(like="Intensity")
 
-# What fraction of all intensity values are zero?
-print("Fraction of zeros:", round((intensities == 0).mean().mean(), 2))
-
 # Turn 0 into NaN, so that calculations skip it.
 measured = intensities.replace(0, np.nan)
 
@@ -516,16 +504,14 @@ print(df[["Sequence", "n_detected", "mean_with_zeros", "mean_intensity"]].head(3
 ```
 
 ```text
-Fraction of zeros: 0.43
                      Sequence  n_detected  mean_with_zeros  mean_intensity
 0         NLPIMSTASVEIDDALYSR           7     1.146447e+06    3.766899e+06
 1  SPVSESVSPVVPDYLPTENGDFLSSK           8     1.292109e+06    3.714812e+06
 2           MNSSDEEKQLQLITSLK          14     1.683168e+06    2.765204e+06
 ```
 
-43% of the intensities are zeros. For the first peptide, which was detected
-in only 7 of the 23 samples, including the zeros underestimates its mean
-intensity more than three-fold.
+For the first peptide, which was detected in only 7 of the 23 samples,
+including the zeros underestimates its mean intensity more than three-fold.
 
 What you do about missing values depends on the question. Common choices
 are to:
@@ -632,10 +618,7 @@ tend to be more or less intense, and whether the relationship looks strong.
 
 ## Summarise groups of rows
 
-% VIDEO-TODO D: Summarise and reshape
-:::{note} Video coming soon
-A short video for this section will be added here.
-:::
+<iframe title="Week 11: Summarise and reshape" width="560" height="315" src="https://www.youtube.com/embed/OpjSseWIYKs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Many peptides come from the same protein. To summarise by protein, use
 `groupby`: it splits the rows into groups that share a value, calculates
